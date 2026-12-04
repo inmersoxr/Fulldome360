@@ -1,15 +1,15 @@
-# Doctor Brown Labs — Domo Master
+# Doctor Brown Labs — Cinema Inmersivo
 
-Construir en Blender un gemelo digital del Cinema Inmersivo:
+Continuar desde el Domo Master existente en Blender y convertirlo en un demo interactivo en PlayCanvas. No reconstruir la geometría aprobada.
 
-- Domo geodésico 4V, 5/8 de esfera, 10 m de diámetro nominal, con frame tubular de aluminio.
-- Cubierta exterior negra blackout personalizable, sobre el frame; pantalla interior blanca hemisférica de presión negativa, por debajo del frame.
-- Puerta rectangular tipo residencial, integrada, sin túnel. Referencia: https://fulldome.pro/domes/dome-10/
-- Anillo perimetral interior a la altura del primer nivel estructural desde la base. Delimita la pantalla activa superior y la zona inferior no proyectada; soporta tres proyectores Full HD (sistema multiproyector con resolución objetivo 4K).
-- Audio 7.1. Capacidad objetivo: 45 personas sentadas o 64 de pie, con asientos removibles.
+Domo 4V de 5/8, 10 m, frame de aluminio, cubierta exterior blackout y pantalla interior por debajo del frame. Anillo horizontal a 1,25 m con tres proyectores (4K objetivo), audio 7.1 y acceso directo. Usar 45 asientos bajos sin patas, reclinados, en filas orientadas al frente; retirables para eventos (64 personas de pie).
 
-El modelo debe tener componentes independientes y editables, preparados para ensamblaje animado, rayos X, branding exterior, texturas de video interiores y futura exportación a PlayCanvas. Mantener ajustables las dimensiones y posiciones no definidas.
+## Demo interactivo
+- Exportar el modelo a GLB optimizado, con componentes independientes y UV adecuados.
+- Animación de ensamblaje: frame, pantalla interior y cubierta exterior hasta completar el domo.
+- Hotspots y botones con desplazamientos suaves de cámara: levantar la cubierta exterior para revelar el frame, mostrar las capas, aislar la pantalla interior y explicar proyección y audio. Restaurar el estado al cambiar de vista.
+- Rotación exterior y entrada al interior para explorar las experiencias con libertad de mirada.
+- Cambiar colores y texturas de la cubierta exterior, con ejemplos de branding Doctor Brown Labs y temática planetaria.
+- Reproducir imágenes y video Domemaster fulldome sobre la cara interior de la pantalla mediante mapeo correcto, sin deformaciones ni iluminar el resto del recinto. Usar medios de prueba; VIDA aún no está terminado.
 
-Entregar Domo_Master.blend y renders de exterior, frame, capas y equipamiento interior. Visualización industrial realista; no desarrollar todavía la web ni los contenidos.
-
-Define y registra tu propio plan de trabajo en Markdown dentro del repositorio. Ejecútalo autónomamente, verifica el resultado y guarda los entregables y el progreso. Evita documentación redundante y comprobaciones innecesarias.
+Entregar un demo web funcional en PlayCanvas, ligero y compatible con escritorio y móvil. No desarrollar todavía el pitch definitivo ni Entity. Define tu propia planificación breve en Markdown, ejecútala y guarda los resultados en el repositorio. Reutiliza los activos existentes y evita trabajo redundante.
