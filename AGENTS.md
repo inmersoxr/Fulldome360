@@ -7,8 +7,9 @@ Domo 4V de 5/8, 10 m, frame de aluminio, cubierta exterior blackout y pantalla i
 ## Demo interactivo
 - Exportar el modelo a GLB optimizado, con componentes independientes y UV adecuados.
 - Animación de ensamblaje: frame, pantalla interior y cubierta exterior hasta completar el domo.
-- Hotspots y botones con desplazamientos suaves de cámara: levantar la cubierta exterior para revelar el frame, mostrar las capas, aislar la pantalla interior y explicar proyección y audio. Restaurar el estado al cambiar de vista.
-- Rotación exterior y entrada al interior para explorar las experiencias con libertad de mirada.
+- Exploración técnica siempre desde el exterior, con rotación, anotaciones interactivas y viajes suaves de cámara entre componentes. Frame: elevar la cubierta exterior para revelar la estructura. Doble cubierta: separar visualmente las capas. Pantalla: revelar y aislar la pantalla interior desde fuera.
+- Vista de rayos X interactiva: hacer transparentes u ocultar las cubiertas según el componente seleccionado para mostrar desde fuera el anillo, los proyectores, el audio y los asientos, manteniendo visible la silueta del domo. Destacar el componente activo y restaurar los estados al cambiar de anotación.
+- Entrar al domo exclusivamente para experimentar contenidos audiovisuales, con libertad de mirada en 360°. No usar la vista interior para explicar el hardware.
 - Cambiar colores y texturas de la cubierta exterior, con ejemplos de branding Doctor Brown Labs y temática planetaria.
 - Reproducir imágenes y video Domemaster fulldome sobre la cara interior de la pantalla mediante mapeo correcto, sin deformaciones ni iluminar el resto del recinto. Usar medios de prueba; VIDA aún no está terminado.
 
