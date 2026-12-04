@@ -1,14 +1,15 @@
-# Contrato de trabajo para agentes
+# Doctor Brown Labs — Domo Master
 
-## Misión vigente
-Construir el Domo Master en Blender según [docs/DOMO_MASTER.md](docs/DOMO_MASTER.md). El contexto de producto está en [docs/PRODUCT_VISION.md](docs/PRODUCT_VISION.md).
+Construir en Blender un gemelo digital del Cinema Inmersivo:
 
-## Autonomía y persistencia
-El agente responsable define su propia arquitectura técnica, metodología, orden de trabajo, tareas y criterios de validación derivados de los requisitos. No existe una secuencia de ejecución impuesta. Antes de implementar, registra en el repositorio un plan explícito y accionable, con dependencias, resultados verificables y estado de cada tarea, utilizando Markdown. El agente decide el nombre y organización de sus documentos de planificación. Mantén esos documentos actualizados durante la ejecución; registra decisiones, cambios, evidencia, limitaciones y trabajo pendiente de forma que otro agente pueda retomar el proyecto sin depender del historial del chat.
+- Domo geodésico 4V, 5/8 de esfera, 10 m de diámetro nominal, con frame tubular de aluminio.
+- Cubierta exterior negra blackout personalizable, sobre el frame; pantalla interior blanca hemisférica de presión negativa, por debajo del frame.
+- Puerta rectangular tipo residencial, integrada, sin túnel. Referencia: https://fulldome.pro/domes/dome-10/
+- Anillo perimetral interior a la altura del primer nivel estructural desde la base. Delimita la pantalla activa superior y la zona inferior no proyectada; soporta tres proyectores Full HD (sistema multiproyector con resolución objetivo 4K).
+- Audio 7.1. Capacidad objetivo: 45 personas sentadas o 64 de pie, con asientos removibles.
 
-Ejecuta el trabajo directamente. No solicites confirmaciones rutinarias ni conviertas la especificación en una sucesión de microtareas que requieran intervención humana. Reutiliza lo existente; evita repetir comprobaciones o rehacer trabajo válido. Resuelve decisiones reversibles con criterios técnicos y documenta los supuestos. Escala únicamente contradicciones críticas o impedimentos reales que no puedas resolver.
+El modelo debe tener componentes independientes y editables, preparados para ensamblaje animado, rayos X, branding exterior, texturas de video interiores y futura exportación a PlayCanvas. Mantener ajustables las dimensiones y posiciones no definidas.
 
-## Calidad y entregas
-La especificación del producto prevalece sobre preferencias de implementación. Usa Blender y las herramientas que consideres adecuadas. Conserva la editabilidad, coherencia geométrica y separación física de componentes. Inspecciona los resultados visualmente y conserva evidencia de la validación. No declares terminados elementos sin entregables comprobables. Mantén el repositorio reproducible, con rutas claras y sin archivos temporales innecesarios; emplea una estrategia apropiada para activos binarios grandes y documenta su ubicación.
+Entregar Domo_Master.blend y renders de exterior, frame, capas y equipamiento interior. Visualización industrial realista; no desarrollar todavía la web ni los contenidos.
 
-No implementes la web, la inteligencia espacial ni contenidos audiovisuales finales dentro del alcance vigente. No presentes las estimaciones de ingeniería como especificaciones certificadas.
+Define y registra tu propio plan de trabajo en Markdown dentro del repositorio. Ejecútalo autónomamente, verifica el resultado y guarda los entregables y el progreso. Evita documentación redundante y comprobaciones innecesarias.
